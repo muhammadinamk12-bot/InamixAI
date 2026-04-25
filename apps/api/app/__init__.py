@@ -1,0 +1,2 @@
+
+# InamixAI application package
